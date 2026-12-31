@@ -1,17 +1,17 @@
-SAL Living x Mountain View · website update
+SAL Living x Mountain View website
 
-1. In the GitHub project, delete the old folders "img" and "vid" (if there).
-2. Copy everything from this folder into the project, keeping the folders as they are, and replace when asked.
+SMALL UPDATE (the pictures have not changed)
+1. Unzip "SAL MV website update.zip".
+2. In the GitHub project, upload what is inside: index.html, js, logo, app, admin. Keep the folders as they are and replace when asked.
 3. Commit. Vercel updates the site by itself.
 
-GitHub's website takes 100 files at a time, so there use one folder per upload:
-index.html + js + logo + fonts + img + admin, then app, then each folder inside "s".
-GitHub Desktop takes everything in one go.
+FULL SITE (only for a new project)
+Copy everything from "SAL MV website.zip". GitHub's website takes 100 files at a time, so use one folder per upload. GitHub Desktop takes everything in one go.
 
-To check the 3D before uploading, the site must run from a web address.
-Opened by double click, it shows the simple version without 3D.
+To check the 3D before uploading, the site must run from a web address. Opened by double click, it shows the simple version without 3D.
 
 Folders
 js     the 3D stage and the sound
+logo   SAL Living logo and tab icon (files ending in v2)
 s/l    full pictures      s/m  first pictures      s/t  small previews
 s/d    depth              s/k  water, trees and lights
